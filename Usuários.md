@@ -6,6 +6,7 @@ O Sistema será constituído por três (3) tipos de usuários:
 * Cliente
 
 ## Acessos dos usuários
+
 ### Administrador: 
 O Administrador terá acesso a todo o sistema: 
 * **Usuários**: Visualizar, cadastrar, editar e excluir
